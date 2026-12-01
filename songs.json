@@ -11,7 +11,7 @@
     "artist": "The Cure",
     "file": "the-cure-just-like-heaven.html",
     "source": "the-cure_just-like-heaven-chords-39230.html",
-    "hash": "ea136787d0d0112e7f1247e0712691f81600ae30f79932e17286106fc98aa6d2"
+    "hash": "fd796a17af24d8d5477f432c5c430466e00fa65fb869f9f587c2e335cbc52927"
   },
   {
     "title": "Halleys Comet",
@@ -89,7 +89,7 @@
     "artist": "Elvis Costello",
     "file": "elvis-costello-so-like-candy.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_elvis-costello_so-like-candy-chords-1477115.html",
-    "hash": "a5f79d7432d933ba6b30faf5e60ec64ff05dfbe804e68cf251ff913c5a9d1262"
+    "hash": "709352aab56688d405cb74f47960e9cf2417bd746e14dc860efe09e101e6ee1f"
   },
   {
     "title": "Calistan",
@@ -265,14 +265,14 @@
     "artist": "The Beatles",
     "file": "the-beatles-something.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_the-beatles_something-chords-335727.html",
-    "hash": "6f882b9c6b1bd094213c010a4cfe01149d2a1b215f23eee74cf7ff68070d1c47"
+    "hash": "eae4c345adac66222519a60242d9c6b52dc1d48c27c71638898f362ce19455b1"
   },
   {
     "title": "Strawberry Fields Forever",
     "artist": "The Beatles",
     "file": "the-beatles-strawberry-fields-forever.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_the-beatles_strawberry-fields-forever-chords-728419.html",
-    "hash": "8bfd49f158822fa649f96e2b6486e79bb5d79088de05bbf8500685c3680f6ad1"
+    "hash": "03bd44745e7586a64631ca0e7477a6751405b745e7da0eeee6f2ef28b065cd01"
   },
   {
     "title": "Come Back From San Francisco",
@@ -538,7 +538,7 @@
     "artist": "The Beatles",
     "file": "the-beatles-julia.html",
     "source": "JULIA CHORDS (ver 2) by The Beatles @ Ultimate-Guitar.Com.html",
-    "hash": "7b0d31ef14cf424d788807cdc406785050589949d341fa41dfbbeea298a4d30c"
+    "hash": "d77a4c791db852ef991485dd60495318763fdad3daae889bcf57e732e40d29ce"
   },
   {
     "title": "It Aint Me Babe",
@@ -569,7 +569,7 @@
     "artist": "The Beatles",
     "file": "the-beatles-ive-just-seen-a-face.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_the-beatles_ive-just-seen-a-face-chords-1061795.html",
-    "hash": "58858381ce38e6a3c022b243bd75689bae7d836bf1150ca5bc257d43630f14af",
+    "hash": "c623d0fd1302f0ea18d512e4862706ba24fbf5f9bd26ec28b21c867295c8550a",
     "bars": true
   },
   {
@@ -748,7 +748,7 @@
     "artist": "Souvenirs",
     "file": "souvenirs-spansk-poesi.html",
     "source": "manuel",
-    "hash": "8b1bdb5c5716cc9ac83a7ba55036909a04671abab3ae661c856847892f415f6b"
+    "hash": "26f65adc6382cd15512e8dc2a523fddd57da859579c610a839bae459ee14fc3b"
   },
   {
     "title": "Lather",
@@ -834,7 +834,7 @@
     "artist": "Elvis Costello",
     "file": "elvis-costello-gods-comic.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_elvis-costello_gods-comic-chords-63875_-2.html",
-    "hash": "c51f7baf0947266996f55adf0b38c858273d335b557f4aeebd2fbca2d906f903"
+    "hash": "5f20e626d4eee75869b38f1cd46de45084f1af0001fb4a706dbe010656c6f738"
   },
   {
     "title": "Termodragten",
@@ -1168,20 +1168,55 @@
     "artist": "David Bowie",
     "file": "david-bowie-conversation-piece.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_david-bowie_conversation-piece-chords-593396.html",
-    "hash": "b11818e09fcaa21c0d34c371c784a7748878d22ce08d16b8269609a40be96f74"
+    "hash": "428bff0952de3889cabc8647b36b969de79f91504c5a8092da96a335e0e37cfa"
   },
   {
     "title": "Golden Slumbers Carry That Weight The End",
     "artist": "The Beatles",
     "file": "the-beatles-golden-slumbers-carry-that-weight-the-end.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_the-beatles_golden-slumbers-carry-that-weight-the-end-chords-1982981.html",
-    "hash": "5347b8079e10d9d3b600fa4b9ee63ad54357153a35187f6cd73ee415166c137f"
+    "hash": "cac4bbcd694b440b5df739ecf5c1a290c7bb18fb8428b6361c42c78abc53f574"
   },
   {
     "title": "Go Your Own Way",
     "artist": "Fleetwood Mac",
     "file": "fleetwood-mac-go-your-own-way.html",
     "source": "view-source_https___tabs.ultimate-guitar.com_tab_fleetwood-mac_go-your-own-way-chords-13586.html",
-    "hash": "3a09883730114286b9e77db85ae3cabf8c6baa39544bcd87082eb695e4a2ad93"
+    "hash": "c4adb7f362febd8271cf4013dfa32e643c736b21b4ae8f430aadc28df1f4f658"
+  },
+  {
+    "title": "Jogging",
+    "artist": "Richard Dawson",
+    "file": "richard-dawson-jogging.html",
+    "source": "view-source_https___tabs.ultimate-guitar.com_tab_richard-dawson_jogging-chords-2928593.html",
+    "hash": "56d5433ece4a3fc2fc8896d073a28f3bae297738835f9726be3e168b23a61fad"
+  },
+  {
+    "title": "Mississippi",
+    "artist": "Bob Dylan",
+    "file": "bob-dylan-mississippi.html",
+    "source": "view-source_https___tabs.ultimate-guitar.com_tab_bob-dylan_mississippi-chords-1752304.html",
+    "hash": "88c5a43e20def93ca77834141226e08cb4ee1274817bda6e0c2defb0f27a0b72"
+  },
+  {
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "file": "the-beatles-let-it-be.html",
+    "source": "view-source_https___tabs.ultimate-guitar.com_tab_the-beatles_let-it-be-chords-60690.html",
+    "hash": "a9be7ad7404529cdc5742f996035cd300ca2e9b98ddb4dc1c37fda8e947a97f6"
+  },
+  {
+    "title": "The Stranger Song",
+    "artist": "Leonard Cohen",
+    "file": "leonard-cohen-the-stranger-song.html",
+    "source": "view-source_https___tabs.ultimate-guitar.com_tab_leonard-cohen_the-stranger-song-chords-1768452.html",
+    "hash": "c9bfde35b382d427f0091ca8c83f873ad0347fabb2eb18f7c1a6b73cc473e389"
+  },
+  {
+    "title": "New Coat Of Paint",
+    "artist": "Tom Waits",
+    "file": "tom-waits-new-coat-of-paint.html",
+    "source": "view-source_https___tabs.ultimate-guitar.com_tab_tom-waits_new-coat-of-paint-chords-1006374.html",
+    "hash": "b5b062976dd3bff0aea6b6dc047d5018b1f0f923ddab338cf103e62a30c4c67a"
   }
 ]
