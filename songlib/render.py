@@ -435,6 +435,11 @@ def make_song_html(
       margin: 0 auto;
       padding: 12mm 14mm 56px;
     }}
+    @media screen and (max-width: 459.9mm) {{
+      .page:not(:only-child) {{ min-height: auto; }}
+      .page + .page {{ padding-top: 0; }}
+      .page:not(:last-child) {{ padding-bottom: 0; }}
+    }}
     @media screen and (min-width: 460mm) {{
       .pages-wrap {{ flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10mm; }}
       .page {{ margin: 0; box-shadow: 0 2px 10px rgba(0, 0, 0, .18); }}

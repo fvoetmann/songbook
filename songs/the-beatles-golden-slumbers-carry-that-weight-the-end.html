@@ -18,6 +18,11 @@
       margin: 0 auto;
       padding: 12mm 14mm 56px;
     }
+    @media screen and (max-width: 459.9mm) {
+      .page:not(:only-child) { min-height: auto; }
+      .page + .page { padding-top: 0; }
+      .page:not(:last-child) { padding-bottom: 0; }
+    }
     @media screen and (min-width: 460mm) {
       .pages-wrap { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10mm; }
       .page { margin: 0; box-shadow: 0 2px 10px rgba(0, 0, 0, .18); }
@@ -934,7 +939,7 @@
 <div class="block line-group"><div class="line"><span class="seg"><span class="lyr">The </span></span><span class="seg"><span class="chord">G/A</span><span class="lyr">love you take</span></span></div></div>
 <div class="block line-group"><div class="line"><span class="seg"><span class="lyr">Is </span></span><span class="seg"><span class="chord">F</span><span class="lyr">equal to the </span></span><span class="seg"><span class="chord">Dm7</span><span class="lyr">love</span></span></div></div>
 <div class="block line-group"><div class="line"><span class="seg"><span class="chord">G7</span><span class="lyr">You </span></span><span class="seg"><span class="chord">C</span><span class="lyr">make</span></span></div></div>
-<div class="block line-group line-group-last"><div class="line"><span class="seg"><span class="chord">D</span><span class="lyr">Ah</span></span><span class="seg"><span class="chord">Cm7</span><span class="lyr">  </span></span><span class="seg"><span class="chord">F</span><span class="lyr"></span></span><span class="seg"><span class="chord">C</span><span class="lyr"></span></span></div></div>
+<div class="block line-group line-group-last"><div class="line"><span class="seg"><span class="chord">D</span><span class="lyr">Ah</span></span><span class="seg"><span class="chord">Cm7</span><span class="lyr"> </span></span><span class="seg"><span class="chord">F</span><span class="lyr"></span></span><span class="seg"><span class="chord">C</span><span class="lyr"></span></span></div></div>
     </div>
     
   </div>
